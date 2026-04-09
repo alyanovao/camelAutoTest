@@ -1,0 +1,11 @@
+camel:
+  servlet:
+    mapping:
+      context-path: /api/*
+  rest:
+    component: servlet
+    binding-mode: json
+    #context-path: "/api"
+    port: 8080
+    data-format-property:
+      prettyPrint: true
